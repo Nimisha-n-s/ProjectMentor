@@ -1,0 +1,287 @@
+
+/* GENERAL STYLING */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f7f7fc;
+  color: #20213a;
+  font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+header {
+  background: white;
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: bold;
+  color: #635bdb;
+}
+
+.logo span {
+  color: #24243c;
+}
+
+nav a {
+  margin-left: 22px;
+  text-decoration: none;
+  color: #666;
+  font-size: 14px;
+}
+
+/* MAIN SECTION */
+main {
+  max-width: 1050px;
+  margin: 55px auto;
+  padding: 0 20px;
+}
+
+/* HERO SECTION */
+.hero {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.hero small {
+  color: #635bdb;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+h1 {
+  font-size: 38px;
+  margin: 12px 0;
+}
+
+.hero p {
+  color: #777;
+  line-height: 1.7;
+}
+
+/* TWO COLUMN LAYOUT */
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+/* CARDS */
+.card {
+  background: white;
+  padding: 27px;
+  border-radius: 15px;
+  border: 1px solid #eee;
+  box-shadow: 0 5px 25px #00000008;
+}
+
+h2 {
+  font-size: 20px;
+  margin-top: 0;
+}
+
+.muted {
+  color: #888;
+  font-size: 13px;
+}
+
+/* FORM */
+label {
+  display: block;
+  font-weight: bold;
+  font-size: 13px;
+  margin: 17px 0 7px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  background: white;
+  color: #20213a;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #635bdb;
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* BUTTONS */
+button {
+  background: #635bdb;
+  color: white;
+  border: 0;
+  border-radius: 8px;
+  padding: 13px 18px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #5149c5;
+}
+
+button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.submit {
+  width: 100%;
+  margin-top: 22px;
+}
+
+/* EMPTY RESULTS */
+.empty {
+  text-align: center;
+  padding: 65px 10px;
+  color: #999;
+}
+
+.empty div {
+  font-size: 35px;
+}
+
+/* LOADING AND ERROR */
+.message {
+  color: #635bdb;
+  font-size: 13px;
+}
+
+.error {
+  color: #b42318;
+  background: #fff1f0;
+  border: 1px solid #ffd5d2;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+/* PROJECT IDEA CARDS */
+.idea {
+  border: 1px solid #eee;
+  padding: 16px;
+  border-radius: 10px;
+  margin-top: 14px;
+}
+
+.idea h3 {
+  font-size: 16px;
+  margin: 10px 0 8px;
+}
+
+.idea p {
+  color: #777;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.idea button {
+  margin-top: 12px;
+  font-size: 12px;
+  padding: 9px 12px;
+}
+
+/* IDEA TAG */
+.tag {
+  display: inline-block;
+  background: #f0efff;
+  color: #635bdb;
+  border-radius: 20px;
+  padding: 5px 9px;
+  font-size: 11px;
+}
+
+/* PROJECT PROPOSAL */
+.proposal {
+  margin-top: 25px;
+}
+
+.status {
+  color: #19845c;
+  font-size: 12px;
+}
+
+.section {
+  border-top: 1px solid #eee;
+  padding: 14px 0;
+}
+
+.section h3 {
+  font-size: 14px;
+}
+
+.section p {
+  color: #666;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 4px 0;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  color: #999;
+  padding: 35px;
+  font-size: 12px;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 750px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: 29px;
+  }
+
+  nav {
+    display: none;
+  }
+}
+
+/* PRINT PROPOSAL */
+@media print {
+  header,
+  footer,
+  #form,
+  #results,
+  .hero,
+  .proposal > button {
+    display: none !important;
+  }
+
+  body {
+    background: white;
+  }
+
+  main {
+    margin: 0;
+    max-width: none;
+  }
+
+  .proposal {
+    display: block;
+    border: 0;
+    box-shadow: none;
+  }
+}
